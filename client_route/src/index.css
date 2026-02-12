@@ -1,0 +1,18 @@
+:root {
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(16, 13, 13, 0.87);
+  background: linear-gradient(135deg, #f3c6f5 0%, #edace6 100%);
+
+
+}
+
+
+
+
+

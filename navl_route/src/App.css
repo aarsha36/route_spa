@@ -1,0 +1,35 @@
+/* src/App.css */
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 15px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 4px 6px;
+}
+
+.active {
+  color: blue;
+  border-bottom: 2px solid blue;
+}
+
+.box {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
